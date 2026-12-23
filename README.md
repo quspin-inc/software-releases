@@ -9,6 +9,7 @@ downloads only; it contains no source code.
 |---|---|---|
 | [Neuro-1 Control Center](https://github.com/quspin-inc/software-releases/releases/tag/neuro1-control-center-v1.88) | 1.88 | Windows x64 |
 | [QTFM2 UI](https://github.com/quspin-inc/software-releases/releases/tag/qtfm2-ui-v7.02) | 7.02 | Windows x64 |
+| [QTFM2 Firmware Updater](https://github.com/quspin-inc/software-releases/releases/tag/qtfm2-firmware-updater-v1.2) | 1.2 | Windows x64 |
 | [QTFM Simple Gradiometer](https://github.com/quspin-inc/software-releases/releases/tag/qtfm-simple-gradiometer-v1.4.1) | 1.4.1 | Windows x64 |
 
 All versions are listed on the [Releases page](https://github.com/quspin-inc/software-releases/releases).
